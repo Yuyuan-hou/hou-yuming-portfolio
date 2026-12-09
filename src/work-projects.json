@@ -1,0 +1,298 @@
+{
+  "categories": [
+    {
+      "id": "packaging",
+      "label": "包装设计"
+    },
+    {
+      "id": "poster",
+      "label": "海报设计"
+    },
+    {
+      "id": "cultural",
+      "label": "文创设计"
+    },
+    {
+      "id": "ip",
+      "label": "IP 设计"
+    },
+    {
+      "id": "illustration",
+      "label": "插画"
+    },
+    {
+      "id": "photography",
+      "label": "摄影"
+    },
+    {
+      "id": "motion",
+      "label": "动态设计"
+    },
+    {
+      "id": "editorial",
+      "label": "书籍与画册"
+    }
+  ],
+  "projects": [
+    {
+      "id": "puppetry-packaging",
+      "category": "packaging",
+      "title": "木偶戏元素创意设计",
+      "type": "gallery",
+      "items": [
+        "packaging/01.webp",
+        "packaging/02.webp",
+        "packaging/03.webp",
+        "packaging/04.webp",
+        "packaging/05.webp",
+        "packaging/06.webp",
+        "packaging/07.webp",
+        "packaging/08.webp",
+        "packaging/09.webp",
+        "packaging/10.webp",
+        "packaging/11.webp",
+        "packaging/12.webp"
+      ],
+      "cover": "packaging/02.webp",
+      "coverFit": "contain"
+    },
+    {
+      "id": "peach-posters",
+      "category": "poster",
+      "title": "黄桃系列海报",
+      "type": "gallery",
+      "items": [
+        "posters/01.webp",
+        "posters/02.webp",
+        "posters/03.webp"
+      ],
+      "cover": "posters/01.webp",
+      "coverFit": "contain",
+      "coverSequence": [
+        "posters/01.webp",
+        "posters/02.webp",
+        "posters/03.webp"
+      ]
+    },
+    {
+      "id": "solar-term-graphics",
+      "category": "cultural",
+      "title": "节气纹样与海报",
+      "type": "gallery",
+      "items": [
+        "culture/01.webp",
+        "culture/02.webp",
+        "culture/03.webp",
+        "culture/04.webp",
+        "culture/05.webp",
+        "culture/06.webp",
+        "culture/07.webp",
+        "culture/08.webp",
+        "culture/09.webp",
+        "culture/10.webp",
+        "culture/11.webp",
+        "culture/12.webp",
+        "culture/25.webp",
+        "culture/26.webp",
+        "culture/27.webp",
+        "culture/28.webp",
+        "culture/31.webp",
+        "culture/32.webp",
+        "culture/34.webp",
+        "culture/35.webp",
+        "culture/36.webp",
+        "culture/37.webp"
+      ],
+      "cover": "culture/31.webp",
+      "coverFit": "contain"
+    },
+    {
+      "id": "solar-term-products",
+      "category": "cultural",
+      "title": "节气文创延展",
+      "type": "gallery",
+      "items": [
+        "culture/13.webp",
+        "culture/14.webp",
+        "culture/15.webp",
+        "culture/16.webp",
+        "culture/17.webp",
+        "culture/18.webp",
+        "culture/19.webp",
+        "culture/20.webp",
+        "culture/21.webp",
+        "culture/22.webp",
+        "culture/23.webp",
+        "culture/24.webp",
+        "culture/29.webp",
+        "culture/30.webp",
+        "culture/33.webp"
+      ],
+      "cover": "culture/33.webp",
+      "coverFit": "cover"
+    },
+    {
+      "id": "panda-ip",
+      "category": "ip",
+      "title": "熊猫 IP 设计",
+      "type": "gallery",
+      "items": [
+        "character/01.webp",
+        "character/02.webp",
+        "character/03.webp"
+      ],
+      "cover": "character/01.webp",
+      "coverFit": "contain"
+    },
+    {
+      "id": "illustration-studies",
+      "category": "illustration",
+      "title": "插画练习",
+      "type": "gallery",
+      "items": [
+        "illustration/01.webp",
+        "illustration/02.webp",
+        "illustration/03.webp",
+        "illustration/04.webp"
+      ],
+      "cover": "illustration/03.webp",
+      "coverFit": "contain",
+      "coverSequence": [
+        "illustration/01.webp",
+        "illustration/03.webp",
+        "illustration/04.webp"
+      ]
+    },
+    {
+      "id": "landscape-photography",
+      "category": "photography",
+      "title": "风景摄影",
+      "type": "gallery",
+      "items": [
+        "landscape/01.webp",
+        "landscape/02.webp",
+        "landscape/03.webp",
+        "landscape/04.webp",
+        "landscape/05.webp",
+        "landscape/06.webp",
+        "landscape/07.webp",
+        "landscape/08.webp",
+        "landscape/09.webp",
+        "landscape/10.webp",
+        "landscape/11.webp",
+        "landscape/12.webp"
+      ],
+      "cover": "landscape/02.webp",
+      "coverFit": "cover"
+    },
+    {
+      "id": "portrait-photography",
+      "category": "photography",
+      "title": "人像摄影",
+      "type": "gallery",
+      "items": [
+        "portrait/01.webp",
+        "portrait/02.webp",
+        "portrait/03.webp",
+        "portrait/04.webp",
+        "portrait/05.webp"
+      ],
+      "cover": "portrait/01.webp",
+      "coverFit": "contain"
+    },
+    {
+      "id": "motion-posters",
+      "category": "motion",
+      "title": "动态海报合集",
+      "type": "video",
+      "cover": "video/pineapple.webp",
+      "coverSequence": [
+        "video/pineapple.webp",
+        "video/festival.webp",
+        "video/yang.webp",
+        "video/li.webp"
+      ],
+      "videos": [
+        {
+          "title": "菠萝音乐节",
+          "video": "video/pineapple.mp4",
+          "cover": "video/pineapple.webp"
+        },
+        {
+          "title": "草地音乐节",
+          "video": "video/festival.mp4",
+          "cover": "video/festival.webp"
+        },
+        {
+          "title": "极简音乐之夜",
+          "video": "video/yang.mp4",
+          "cover": "video/yang.webp"
+        },
+        {
+          "title": "艺想天开",
+          "video": "video/li.mp4",
+          "cover": "video/li.webp"
+        }
+      ]
+    },
+    {
+      "id": "album",
+      "category": "editorial",
+      "title": "成都 · 快慢之间",
+      "type": "book",
+      "items": [
+        "album/page-01.jpg",
+        "album/page-02.jpg",
+        "album/page-03.jpg",
+        "album/page-04.jpg",
+        "album/page-05.jpg",
+        "album/page-06.jpg",
+        "album/page-07.jpg",
+        "album/page-08.jpg",
+        "album/page-09.jpg",
+        "album/page-10.jpg"
+      ],
+      "cover": "album/page-01.jpg"
+    },
+    {
+      "id": "book",
+      "category": "editorial",
+      "title": "给自己，以自我",
+      "type": "book",
+      "items": [
+        "book/page-01.jpg",
+        "book/page-02.jpg",
+        "book/page-03.jpg",
+        "book/page-04.jpg",
+        "book/page-05.jpg",
+        "book/page-06.jpg",
+        "book/page-07.jpg",
+        "book/page-08.jpg",
+        "book/page-09.jpg",
+        "book/page-10.jpg",
+        "book/page-11.jpg",
+        "book/page-12.jpg",
+        "book/page-13.jpg",
+        "book/page-14.jpg",
+        "book/page-15.jpg",
+        "book/page-16.jpg",
+        "book/page-17.jpg",
+        "book/page-18.jpg",
+        "book/page-19.jpg",
+        "book/page-20.jpg",
+        "book/page-21.jpg",
+        "book/page-22.jpg",
+        "book/page-23.jpg",
+        "book/page-24.jpg",
+        "book/page-25.jpg",
+        "book/page-26.jpg",
+        "book/page-27.jpg",
+        "book/page-28.jpg",
+        "book/page-29.jpg",
+        "book/page-30.jpg",
+        "book/page-31.jpg"
+      ],
+      "cover": "book/page-01.jpg"
+    }
+  ]
+}

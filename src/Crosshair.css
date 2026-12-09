@@ -1,0 +1,13 @@
+.crosshair-cursor-hidden,
+.crosshair-cursor-hidden * {
+  cursor: none !important;
+}
+
+.crosshair-cursor-hidden :is(video[controls], select, textarea, input, [contenteditable="true"]) {
+  cursor: auto !important;
+}
+
+body:has(dialog[open]) .crosshair-viewport {
+  visibility: hidden;
+}
+
